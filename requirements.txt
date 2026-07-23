@@ -1,0 +1,7 @@
+tensorflow
+music21
+numpy
+pandas
+matplotlib
+tqdm
+streamlit
