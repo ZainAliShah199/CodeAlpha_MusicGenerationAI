@@ -1,7 +1,5 @@
-tensorflow
+streamlit
+tensorflow==2.17.1
 music21
 numpy
 pandas
-matplotlib
-tqdm
-streamlit
